@@ -1,0 +1,9 @@
+{
+  "format": 1,
+  "id": "kopf_wort",
+  "mask": { "file": "mask.png", "width": 401, "padding": 0 },
+  "portrait": { "height": 0.38, "x": 0.5, "y": 0.5, "pivot": 0 },
+  "landscape": { "height": 0.55, "x": 0.5, "y": 0.5, "pivot": 0 },
+  "grid": 3.0,
+  "textFrom": 0.805
+}

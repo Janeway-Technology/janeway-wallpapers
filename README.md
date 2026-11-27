@@ -1,0 +1,73 @@
+---
+
+## Was es ist
+
+Live-Hintergründe für Jane on Android (später auch Jane on Linux): das Janeway-Signet als lebendiges Punktraster, das der Neigung des Geräts folgt. Dieses Repo enthält **nur Daten**, keinen Code. Jane on lädt den Katalog von hier und zeigt neue Hintergründe ohne neue App-Version.
+
+## Hintergründe
+
+| Kopf | Kopf mit Schriftzug |
+|:---:|:---:|
+| <img src="wallpapers/kopf/preview.webp" width="200" alt="Kopf: das Janeway-Signet als Punktraster, Strähnen wehen nach links"> | <img src="wallpapers/kopf_wort/preview.webp" width="200" alt="Kopf mit Schriftzug: Signet und Janeway als ein Block"> |
+| Das Signet mittig, die Strähnen wehen nach links. | Signet und Janeway als ein Block. |
+
+## Nutzen
+
+**Android:** Jane on Android installieren (Labs: [janewaylabs.com/jane-on-android](https://janewaylabs.com/jane-on-android/)), dann Einstellungen › Design › Live-Hintergrund › Festlegen. Der Hintergrund läuft auf Start- und Sperrbildschirm, folgt der Neigung, ein Tippen auf eine freie Stelle schickt eine Welle hindurch. Unsichtbar rechnet er nichts.
+
+**Linux:** folgt mit Jane on Linux.
+
+## Format
+
+`catalog.json` listet alle Hintergründe. Jane on zeigt nur Einträge, deren `engine` es kennt; ältere Versionen blenden neuere Effekte aus, statt abzustürzen.
+
+```json
+{ "format": 1, "wallpapers": [
+  { "id": "kopf", "name": "Kopf", "description": "…", "path": "wallpapers/kopf", "engine": 1, "version": "1.0.0" } ] }
+```
+
+Je Hintergrund ein Ordner unter `wallpapers/<id>/`:
+
+| Datei | Inhalt |
+|---|---|
+| `mask.png` | Die Form: weiß, Alpha = Form (über 127 zählt), transparenter Grund, 300 bis 400 px breit. Dünne Linien (unter etwa 3 px) werden Strähnen im Wind. |
+| `scene.json` | Anordnung und Raster, siehe unten. |
+| `preview.jpg` | Standbild hochkant, 360 px breit, für die Auswahl in der App. |
+| `preview.webp` | Animierte Vorschau für diese Seite. |
+
+```json
+{
+  "format": 1,
+  "id": "kopf",
+  "mask": { "file": "mask.png", "width": 300, "padding": 6 },
+  "portrait":  { "height": 0.38, "x": 0.5,  "y": 0.47,  "pivot": 0 },
+  "landscape": { "height": 0.5,  "x": 0.82, "y": 0.753, "pivot": 0.5 },
+  "grid": 3.4,
+  "textFrom": 0
+}
+```
+
+| Feld | Bedeutung | Erlaubt |
+|---|---|---|
+| `mask.width`, `mask.padding` | Breite, auf die die Maske skaliert wird, und Luft drumherum (Pixel) | 100 bis 600, 0 bis 32 |
+| `portrait`, `landscape` | Höhe der Form als Anteil der Bildschirmhöhe, Mitte `x`/`y` als Anteil, Drehpunkt in Formhöhen ab der Mitte (0,5 = Unterkante) | Höhe 0,1 bis 1, x/y 0 bis 1, pivot -0,5 bis 0,5 |
+| `grid` | Rasterabstand in Punkten einer 390 breiten Hochkant-Ansicht | 2 bis 6 |
+| `textFrom` | Ab dieser Höhe der Maske (Anteil) ist es Schrift: jede linke Buchstabenkante löst sich im Wind | 0 (keine Schrift) bis 1 |
+
+Werte außerhalb der Bereiche verwirft die App samt Eintrag.
+
+## Neuen Hintergrund hinzufügen
+
+1. Maske zeichnen oder aus einem Logo ableiten (weiß auf transparent), als `wallpapers/<id>/mask.png` ablegen.
+2. `scene.json` und `preview.jpg` dazu, Eintrag in `catalog.json`.
+3. `VERSION` und `CHANGELOG.md` anheben, committen, pushen. Jane on sieht ihn beim nächsten Öffnen der Auswahl.
+
+## Weiterführend
+
+[janeway-device](https://github.com/Janeway-Technology/janeway-device) (Jane on Android und Linux, die Engine) · Spec `docs/superpowers/specs/2026-11-27-jane-on-live-hintergrund-design.md` in janeway-suite · [CHANGELOG.md](CHANGELOG.md)
+
+© Janeway Technology, alle Rechte vorbehalten. Signet und Wortmarke sind Marken von Janeway Technology.
+
+---
+
+<p align="center"><sub>Janeway Technology · Neuruppin, Brandenburg</sub></p>

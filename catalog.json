@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "wallpapers": [
+    {
+      "id": "kopf",
+      "name": "Kopf",
+      "description": "Das Signet mittig, die Strähnen wehen nach links.",
+      "path": "wallpapers/kopf",
+      "engine": 1,
+      "version": "1.0.0"
+    },
+    {
+      "id": "kopf_wort",
+      "name": "Kopf mit Schriftzug",
+      "description": "Signet und Janeway als ein Block.",
+      "path": "wallpapers/kopf_wort",
+      "engine": 1,
+      "version": "1.0.0"
+    }
+  ]
+}
