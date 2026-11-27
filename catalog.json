@@ -24,6 +24,38 @@
       "path": "wallpapers/kopf_umgekehrt",
       "engine": 2,
       "version": "1.0.0"
+    },
+    {
+      "id": "kopf_unten",
+      "name": "Kopf groß",
+      "description": "Der Kopf groß, die Büste steht auf der Unterkante.",
+      "path": "wallpapers/kopf_unten",
+      "engine": 1,
+      "version": "1.0.0"
+    },
+    {
+      "id": "ai_chat",
+      "name": "AI Chat",
+      "description": "Das Zeichen von AI Chat, jede linke Kante löst sich im Wind.",
+      "path": "wallpapers/ai_chat",
+      "engine": 1,
+      "version": "1.0.0"
+    },
+    {
+      "id": "automations",
+      "name": "Automations",
+      "description": "Der Blitz von Automations als Punktraster.",
+      "path": "wallpapers/automations",
+      "engine": 1,
+      "version": "1.0.0"
+    },
+    {
+      "id": "messenger",
+      "name": "Messenger",
+      "description": "Die Sprechblase von Messenger als Punktraster.",
+      "path": "wallpapers/messenger",
+      "engine": 1,
+      "version": "1.0.0"
     }
   ]
 }

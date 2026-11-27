@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "id": "ai_chat",
+  "mask": {
+    "file": "mask.png",
+    "width": 300,
+    "padding": 6
+  },
+  "portrait": {
+    "height": 0.3,
+    "x": 0.5,
+    "y": 0.47,
+    "pivot": 0
+  },
+  "landscape": {
+    "height": 0.42,
+    "x": 0.5,
+    "y": 0.5,
+    "pivot": 0
+  },
+  "grid": 3.0,
+  "textFrom": 0.01
+}

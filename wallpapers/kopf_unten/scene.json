@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "id": "kopf_unten",
+  "mask": {
+    "file": "mask.png",
+    "width": 300,
+    "padding": 6
+  },
+  "portrait": {
+    "height": 0.48,
+    "x": 0.5,
+    "y": 0.763,
+    "pivot": 0.5
+  },
+  "landscape": {
+    "height": 0.62,
+    "x": 0.8,
+    "y": 0.693,
+    "pivot": 0.5
+  },
+  "grid": 3.4,
+  "textFrom": 0
+}

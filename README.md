@@ -24,6 +24,11 @@ Live-Hintergründe für Jane on Android (später auch Jane on Linux): das Janewa
 | <img src="wallpapers/kopf/preview.webp" width="200" alt="Kopf: das Janeway-Signet als Punktraster, Strähnen wehen nach links"> | <img src="wallpapers/kopf_wort/preview.webp" width="200" alt="Kopf mit Schriftzug: Signet und Janeway als ein Block"> | <img src="wallpapers/kopf_umgekehrt/preview.webp" width="200" alt="Kopf, Neigung umgekehrt: wie Kopf, reagiert andersherum auf die Neigung"> |
 | Das Signet mittig, die Strähnen wehen nach links. | Signet und Janeway als ein Block. | Wie Kopf, nur reagiert er andersherum auf die Neigung. Ab Jane on 0.4.25 (Engine 2). |
 
+| Kopf groß | AI Chat | Automations | Messenger |
+|:---:|:---:|:---:|:---:|
+| <img src="wallpapers/kopf_unten/preview.webp" width="160" alt="Kopf groß: Büste auf der Unterkante"> | <img src="wallpapers/ai_chat/preview.webp" width="160" alt="AI Chat: Funken-Zeichen als Punktraster"> | <img src="wallpapers/automations/preview.webp" width="160" alt="Automations: Blitz als Punktraster"> | <img src="wallpapers/messenger/preview.webp" width="160" alt="Messenger: Sprechblase als Punktraster"> |
+| Der Kopf groß, die Büste steht auf der Unterkante. | Das Zeichen von AI Chat, jede linke Kante löst sich im Wind. | Der Blitz von Automations. | Die Sprechblase von Messenger. |
+
 ## Nutzen
 
 **Android:** Jane on Android installieren (Labs: [janewaylabs.com/jane-on-android](https://janewaylabs.com/jane-on-android/)), dann Einstellungen › Design › Live-Hintergrund › Festlegen. Der Hintergrund läuft auf Start- und Sperrbildschirm, folgt der Neigung, ein Tippen auf eine freie Stelle schickt eine Welle hindurch. Unsichtbar rechnet er nichts.
