@@ -1,3 +1,16 @@
+<!-- readme-kopf:anfang (erzeugt: dev/readme-kopf.py) -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Janeway-Technology/.github/main/assets/wortmarken/janeway-wallpapers-dunkel.svg">
+    <img alt="Janeway Wallpapers" src="https://raw.githubusercontent.com/Janeway-Technology/.github/main/assets/wortmarken/janeway-wallpapers-hell.svg" width="440">
+  </picture>
+</p>
+
+<p align="center"><b>Live-Hintergründe für Jane on Android und Linux: das Janeway-Signet als Punktraster, als reine Daten ohne App-Update</b></p>
+
+<p align="center"><a href="https://github.com/Janeway-Technology">Janeway Technology</a> › <a href="https://github.com/Janeway-Technology/janeway-suite">Janeway Suite</a> › Wallpapers</p>
+<!-- readme-kopf:ende -->
+
 ---
 
 ## Was es ist
