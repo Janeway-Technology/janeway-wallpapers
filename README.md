@@ -19,10 +19,10 @@ Live-Hintergründe für Jane on Android (später auch Jane on Linux): das Janewa
 
 ## Hintergründe
 
-| Kopf | Kopf mit Schriftzug |
-|:---:|:---:|
-| <img src="wallpapers/kopf/preview.webp" width="200" alt="Kopf: das Janeway-Signet als Punktraster, Strähnen wehen nach links"> | <img src="wallpapers/kopf_wort/preview.webp" width="200" alt="Kopf mit Schriftzug: Signet und Janeway als ein Block"> |
-| Das Signet mittig, die Strähnen wehen nach links. | Signet und Janeway als ein Block. |
+| Kopf | Kopf mit Schriftzug | Kopf, Neigung umgekehrt |
+|:---:|:---:|:---:|
+| <img src="wallpapers/kopf/preview.webp" width="200" alt="Kopf: das Janeway-Signet als Punktraster, Strähnen wehen nach links"> | <img src="wallpapers/kopf_wort/preview.webp" width="200" alt="Kopf mit Schriftzug: Signet und Janeway als ein Block"> | <img src="wallpapers/kopf_umgekehrt/preview.webp" width="200" alt="Kopf, Neigung umgekehrt: wie Kopf, reagiert andersherum auf die Neigung"> |
+| Das Signet mittig, die Strähnen wehen nach links. | Signet und Janeway als ein Block. | Wie Kopf, nur reagiert er andersherum auf die Neigung. Ab Jane on 0.4.25 (Engine 2). |
 
 ## Nutzen
 
@@ -66,8 +66,14 @@ Je Hintergrund ein Ordner unter `wallpapers/<id>/`:
 | `portrait`, `landscape` | Höhe der Form als Anteil der Bildschirmhöhe, Mitte `x`/`y` als Anteil, Drehpunkt in Formhöhen ab der Mitte (0,5 = Unterkante) | Höhe 0,1 bis 1, x/y 0 bis 1, pivot -0,5 bis 0,5 |
 | `grid` | Rasterabstand in Punkten einer 390 breiten Hochkant-Ansicht | 2 bis 6 |
 | `textFrom` | Ab dieser Höhe der Maske (Anteil) ist es Schrift: jede linke Buchstabenkante löst sich im Wind | 0 (keine Schrift) bis 1 |
+| `tilt` | Neigung: Vorzeichen = Richtung, Betrag = Stärke; fehlt es, gilt 1. Braucht `engine` 2 im Katalog | -1,5 bis 1,5 |
 
 Werte außerhalb der Bereiche verwirft die App samt Eintrag.
+
+| `engine` | Kann | Ab Jane on Android |
+|---|---|---|
+| 1 | Maske, Anordnung, Raster, Schrift | 0.4.24 |
+| 2 | dazu `tilt` | 0.4.25 |
 
 ## Neuen Hintergrund hinzufügen
 

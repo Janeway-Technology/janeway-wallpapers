@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "id": "kopf_umgekehrt",
+  "mask": { "file": "mask.png", "width": 300, "padding": 6 },
+  "portrait": { "height": 0.38, "x": 0.5, "y": 0.47, "pivot": 0 },
+  "landscape": { "height": 0.5, "x": 0.82, "y": 0.753, "pivot": 0.5 },
+  "grid": 3.4,
+  "textFrom": 0,
+  "tilt": -1
+}

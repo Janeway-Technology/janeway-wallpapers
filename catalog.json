@@ -16,6 +16,14 @@
       "path": "wallpapers/kopf_wort",
       "engine": 1,
       "version": "1.0.0"
+    },
+    {
+      "id": "kopf_umgekehrt",
+      "name": "Kopf, Neigung umgekehrt",
+      "description": "Wie Kopf, nur reagiert er andersherum auf die Neigung.",
+      "path": "wallpapers/kopf_umgekehrt",
+      "engine": 2,
+      "version": "1.0.0"
     }
   ]
 }

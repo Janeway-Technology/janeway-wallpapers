@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2 · 2026-11-27
+
+„Kopf, Neigung umgekehrt“ (Engine 2, Feld `tilt` = -1): dieselbe Form, reagiert andersherum auf die Neigung. Neues Feld `tilt` im Format beschrieben.
+
 ## 0.1.1 · 2026-11-27
 
 README-Kopf mit Wortmarke „Janeway Wallpapers“ und Brotkrume, erzeugt aus `docs/architecture/abhaengigkeiten.json`.
